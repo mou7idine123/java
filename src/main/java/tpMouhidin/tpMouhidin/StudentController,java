@@ -1,0 +1,13 @@
+@RestController
+public class StudentController {
+
+    @GetMapping("/test")
+    public String test() {
+        return "Ça marche !";
+    }
+
+    @GetMapping("/students")
+    public List<Student> getAll() {
+        return studentRepository.findAll();
+    }
+}
